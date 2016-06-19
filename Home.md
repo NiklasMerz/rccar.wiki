@@ -1,0 +1,18 @@
+# Roadmap
+
+* Dark rover
+* Autonomer Dark Rover
+* Getränkeautomat Aufsatz
+* Ästhetik (Scheinwerfer, Neopixel LEDs)
+
+## Dark Rover
+Ferngesteuertes Auto über HTTP Rest api oder Blynk.
+mit Wlan an Handy Wlan Hotspot
+Pi kamera mit IR filter und IR leds zur Ausleuchtung
+Aulieferung der Software per Resin.io
+
+## Autonomie
+Hin und her gefahre ausweichung von Hindernissen per Ultrasonic Sensoren
+
+## Getränkeautomat
+Einsetzung von Pumpe mit Flasche und Becher auf Ladefläche als dummer Butler. Start der pumpe mit Knopf
