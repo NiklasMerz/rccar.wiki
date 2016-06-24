@@ -5,6 +5,15 @@
 * Getränkeautomat Aufsatz
 * Ästhetik (Scheinwerfer, Neopixel LEDs)
 
+## Features 
+
+* Kamera Stream
+* Kamera aufnahme und Download
+* Steuerung per WLAN (HTTP, blynk etc....)
+* Abstandssesnor zum Bremsen
+* Autnomes Fahren in irgendeiner Form
+* GPS?
+
 ## Dark Rover
 Ferngesteuertes Auto über HTTP Rest api oder Blynk.
 mit Wlan an Handy Wlan Hotspot
