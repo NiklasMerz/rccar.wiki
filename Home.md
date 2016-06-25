@@ -8,7 +8,7 @@
 ## Features 
 
 * Kamera Stream
-* Kamera aufnahme und Download
+* Kamera Aufnahme und Download Seite
 * Steuerung per WLAN (HTTP, blynk etc....)
 * Abstandssesnor zum Bremsen
 * Autnomes Fahren in irgendeiner Form
@@ -25,3 +25,6 @@ Hin und her gefahre ausweichung von Hindernissen per Ultrasonic Sensoren
 
 ## Getränkeautomat
 Einsetzung von Pumpe mit Flasche und Becher auf Ladefläche als dummer Butler. Start der pumpe mit Knopf
+
+## Reiseanhänger
+Anhänger mit Autobatterie zur Stromversogung für weite Fahrten
